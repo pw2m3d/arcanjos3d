@@ -1,2 +1,2 @@
-# arcanjos3d
-site da empresa Arcanjos 3d
+# Arcanjos 3D
+Abra index.html para testar. Publique todos os arquivos na raiz do repositório GitHub Pages. Em Settings > Pages, selecione a branch e pasta root. Configure o domínio personalizado www.arcanjos3d.com.br e no DNS crie um CNAME www apontando para SEU-USUARIO.github.io (substitua pelo usuário real). Consulte a documentação GitHub para configurar também o domínio sem www. Ative Enforce HTTPS após validação. O formulário prepara uma mensagem localmente; não envia dados automaticamente. Não há checkout, preços, fotos de produtos nem WhatsApp confirmado. Edite app.js para atualizar categorias.
